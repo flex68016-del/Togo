@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles/style.css">
+    <title>TogoCréa - Contact</title>
+</head>
+<body>
+    <header class="header">
+        <nav class="nav">
+            <a href="index.html" class="logo">TogoCréa</a>
+            <ul class="nav-links">
+                <li><a href="index.html" class="nav-link">Accueil</a></li>
+                <li><a href="services.html" class="nav-link">Services</a></li>
+                <li><a href="equipe.html" class="nav-link">Équipe</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Contactez-Nous</h1>
+            <p>Nous serons ravis de répondre à vos questions et de discuter de vos projets.</p>
+        </div>
+    </section>
+
+    <section>
+        <div class="form-container">
+            <h2 class="section-title">Nous Contacter</h2>
+            <form>
+                <div class="form-group">
+                    <label for="nom">Nom</label>
+                    <input type="text" id="nom" placeholder="Votre nom" required>
+                </div>
+                <div class="form-group">
+                    <label for="prenom">Prénom</label>
+                    <input type="text" id="prenom" placeholder="Votre prénom" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" placeholder="votre@email.com" required>
+                </div>
+                <div class="form-group">
+                    <label for="password">Mot de passe</label>
+                    <input type="password" id="password" required>
+                </div>
+                <div class="form-group">
+                    <label for="naissance">Date de naissance</label>
+                    <input type="date" id="naissance">
+                </div>
+                <div class="form-group">
+                    <label>Sexe</label>
+                    <div class="checkbox-group">
+                        <div class="checkbox-item">
+                            <input type="radio" name="sexe" value="Masculin" required>
+                            <label>Masculin</label>
+                        </div>
+                        <div class="checkbox-item">
+                            <input type="radio" name="sexe" value="Feminin" required>
+                            <label>Féminin</label>
+                        </div>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="pays">Pays</label>
+                    <select id="pays" multiple>
+                        <option>CANADA</option>
+                        <option>USA</option>
+                        <option>FRANCE</option>
+                        <option>BRESIL</option>
+                        <option>MEXIQUE</option>
+                        <option>JAPON</option>
+                        <option>RUSSIE</option>
+                        <option>CHINE</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="piece">Pièce d'identité</label>
+                    <input type="file" id="piece">
+                </div>
+                <div class="form-group">
+                    <label for="motif">Motif de la prise de contact</label>
+                    <input type="text" id="motif" placeholder="Votre motif">
+                </div>
+                <div class="form-group">
+                    <label for="rendezvous">Date de rendez-vous</label>
+                    <input type="datetime-local" id="rendezvous">
+                </div>
+                <div class="form-group">
+                    <label for="couleur">Couleur du lieu de rendez-vous</label>
+                    <input type="color" id="couleur">
+                </div>
+                <div class="form-group">
+                    <label for="satisfaction">Pourcentage de satisfaction</label>
+                    <input type="range" id="satisfaction">
+                </div>
+                <div class="form-group">
+                    <label for="message">Message de motivation</label>
+                    <textarea id="message" placeholder="Votre message"></textarea>
+                </div>
+                <button type="submit" class="btn"><a href="merci.html" target="_blank">Valider</a></button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <p>© 2024 TogoCréa - Agence Digitale du Togo. Tous droits réservés.</p>
+    </footer>
+</body>
+</html>
